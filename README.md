@@ -6,7 +6,12 @@ I build offensive and defensive cyber models targeting Tier‑1 adversaries, wit
 
 ---
 
-## 🔍 Key Projects (10 Total)
+## 🔍 Key Projects (12 Total)
+[Zomato Restaurant Data Analysis Case Study]https://github.com/Sidhant1s/Zomato-Restaurant-Data-Analysis-Case-Study
+An end-to-end data analytics case study on Zomato restaurant data using Power Query and Tableau to analyze pricing dynamics, customer ratings, and cuisine trends.
+
+[Cyclistic Bike-Share Case Study]https://github.com/Sidhant1s/Cyclistic-Bike-Share-Case-Study
+A data analytics portfolio capstone project analyzing historical bike-share usage trends to uncover behavioral splits between casual riders and annual members, complete with Python automation, Tableau data visualizations, and strategic conversion recommendations.
 
 🪱 [**Worm‑Assisted Surveillance on Monero**](https://github.com/Sidhant1s/monero-worm-surveillance)  
 A **conceptual** Tier‑1 adversary model using entropy filtering, behavioral probes, and OS‑level worms to trace XMR receivers.
