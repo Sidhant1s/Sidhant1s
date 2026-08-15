@@ -1,6 +1,6 @@
-# 🧠 **Sidhant Negi – Cybersecurity Researcher**
+# 🧠 **# 📊 Sidhant Negi – Data Analyst & Cybersecurity Researcher**
 
-I build offensive and defensive cyber models targeting Tier‑1 adversaries, with a focus on privacy protocols, worm‑based endpoint surveillance, and passive space signal detection.
+I leverage data analytics to uncover actionable insights, optimizing pricing strategies, consumer behavior modeling, and operational performance through Python, Power Query, and Tableau. Building upon this analytical foundation, I develop advanced offensive and defensive cyber models targeting Tier-1 adversaries, with a specialized focus on privacy protocols, endpoint surveillance, and passive space signal detection.
 
 🔗 **GitHub Profile**: [github.com/Sidhant1s](https://github.com/Sidhant1s)
 
@@ -45,19 +45,23 @@ An AI‑based safety model using facial emotion recognition, sudden action detec
 
 ---
 
-## 🛠️ Interests  
-- Blockchain surveillance  
-- Endpoint malware logic  
-- Signal intelligence (SIGINT)  
-- AI‑based deception detection  
-- Cybersecurity & Digital Forensics  
-- AI‑Powered Security Systems  
-- OS‑Level Data Protection  
-- Intrusion Detection & Response  
-- Secure Data Exfiltration Control  
-- Biometric & Emotion‑Based Authentication  
-- AI‑Powered Robotics
+## 🛠️ Interests
 
+- Data Analytics & Visualization
+- Exploratory Data Analysis
+- Business Intelligence & Pricing Dynamics
+- Consumer Behavior Modeling
+- Blockchain surveillance
+- Endpoint malware logic
+- Signal intelligence (SIGINT)
+- AI-based deception detection
+- Cybersecurity & Digital Forensics
+- AI-Powered Security Systems
+- OS-Level Data Protection
+- Intrusion Detection & Response
+- Secure Data Exfiltration Control
+- Biometric & Emotion-Based Authentication
+- AI-Powered Robotics
 ---
 
 ## 📫 Contact  
