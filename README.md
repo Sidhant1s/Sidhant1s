@@ -6,7 +6,10 @@ I leverage data analytics to uncover actionable insights, optimizing pricing str
 
 ---
 
-## 🔍 Key Projects (12 Total)
+## 🔍 Key Projects 
+[Global Startup Ecosystem Analysis](https://github.com/Sidhant1s/global-startup-ecosystem-analysis)
+An end-to-end data analytics project evaluating global startup ecosystems using multi-table SQL queries, relational database management (PostgreSQL/DBeaver), and interactive Tableau dashboards to uncover key funding metrics, geographic hubs, and sector trends.
+
 [**Zomato Restaurant Data Analysis Case Study**](https://github.com/Sidhant1s/Zomato-Restaurant-Data-Analysis-Case-Study)
 An end-to-end data analytics case study on Zomato restaurant data using Power Query and Tableau to analyze pricing dynamics, customer ratings, and cuisine trends.
 
