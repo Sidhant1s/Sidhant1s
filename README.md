@@ -7,6 +7,15 @@ I leverage data analytics to uncover actionable insights, optimizing pricing str
 ---
 
 ## 🔍 Key Projects 
+
+[**Bank Customer Churn Analysis**](https://github.com/Sidhant1s/Bank-Customer-Churn-Analysis-Power-BI) An analysis of customer churn in a bank, built entirely in Power BI.
+
+[**Indian Personal Finance and Spending Habits**](https://github.com/Sidhant1s/Indian-Personal-Finance-and-Spending-Habits) Data analysis of the personal finance and spending habits of 20,000 individuals in India, comparing disposable income, rent and potential savings by city tier and occupation.
+
+[**S&P 500 Stock Analysis (2014–2017)**](https://github.com/Sidhant1s/sp500-stock-analysis-2014-2017) Analysis of S&P 500 daily stock prices to identify top-performing stocks by price and trading volume, using Power Query for cleaning and Tableau for visualization.
+
+[**Deloitte Australia Data Analytics Job Simulation**](https://github.com/Sidhant1s/deloitte-australia-data-analytics-simulation) Solutions for the Forage job simulation, featuring Tableau telemetry dashboard analysis and Excel-based forensic compensation classification.
+
 [Global Startup Ecosystem Analysis](https://github.com/Sidhant1s/global-startup-ecosystem-analysis)
 An end-to-end data analytics project evaluating global startup ecosystems using multi-table SQL queries, relational database management (PostgreSQL/DBeaver), and interactive Tableau dashboards to uncover key funding metrics, geographic hubs, and sector trends.
 
